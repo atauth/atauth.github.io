@@ -1,0 +1,6 @@
+{
+  "name": "Empty App",
+  "description": "Minimal starter application repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
